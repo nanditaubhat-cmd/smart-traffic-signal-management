@@ -36,7 +36,19 @@ DEFAULT = {
 }
 
 if "vehicles" not in st.session_state:
-st.session_state.vehicles = DEFAULT.copy()
+    st.session_state.vehicles = DEFAULT.copy()
+
+if "active" not in st.session_state:
+    st.session_state.active = "East"
+
+if "emergency" not in st.session_state:
+    st.session_state.emergency = "None"
+
+if "history" not in st.session_state:
+    st.session_state.history = []
+
+if "pedestrian" not in st.session_state:
+    st.session_state.pedestrian = False
 
 if "active" not in st.session_state:
 st.session_state.active = "East"
