@@ -63,7 +63,7 @@ if "pedestrian" not in st.session_state:
     st.session_state.pedestrian = False
 
 def green_time(count):
-return min(60, max(10, 10 + int(count * 0.8)))
+    return min(60, max(10, 10 + int(count * 0.8)))
 
 def select_direction():
 if st.session_state.emergency != "None":
