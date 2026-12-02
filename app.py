@@ -51,16 +51,16 @@ if "pedestrian" not in st.session_state:
     st.session_state.pedestrian = False
 
 if "active" not in st.session_state:
-st.session_state.active = "East"
+    st.session_state.active = "East"
 
 if "emergency" not in st.session_state:
-st.session_state.emergency = "None"
+    st.session_state.emergency = "None"
 
 if "history" not in st.session_state:
-st.session_state.history = []
+    st.session_state.history = []
 
 if "pedestrian" not in st.session_state:
-st.session_state.pedestrian = False
+    st.session_state.pedestrian = False
 
 def green_time(count):
 return min(60, max(10, 10 + int(count * 0.8)))
